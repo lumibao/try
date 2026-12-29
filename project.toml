@@ -1,0 +1,17 @@
+-- Rojo project file for OPEN LATE: AFTER HOURS
+-- Sync this folder tree into Roblox Studio using Rojo.
+--   rojo serve   (live sync)  or  rojo build place.rbxlx
+-- See README.md for the full Studio assembly instructions (Rojo-free path).
+
+name = "OpenLateAfterHours"
+
+[place]
+name = "OpenLateAfterHours"
+
+# Map the `project/` tree into the Roblox instance hierarchy.
+[instance]
+ReplicatedStorage = "project/ReplicatedStorage"
+ServerScriptService = "project/ServerScriptService"
+ServerStorage = "project/ServerStorage"
+StarterPlayer = "project/StarterPlayer"
+StarterGui = "project/StarterGui"

@@ -1,0 +1,10 @@
+# Roblox/Rojo build outputs
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+build/
+dist/
+# Local tooling
+__pycache__/
+*.pyc
